@@ -38,7 +38,6 @@
 * **단점**: 업데이트 방향이 불안정해서 **과정이 시끄럽고(noisy)**, 최저점을 지나쳐 갈 수도 있습니다.
 * **특징**: 이 '비틀거림'이 오히려 **지역 최솟값(Local Minimum)**에 빠지지 않고 **전역 최솟값(Global Minimum)**을 찾는 데 도움이 되기도 합니다.
 
-[Image comparing GD and SGD convergence paths]
 
 #### 다. 미니배치 경사 하강법 (Mini-batch Gradient Descent)
 
