@@ -1,1 +1,2 @@
-Welcome to the ml-deep-learning-study wiki!
+## 학습 계획
+[[ 머신러닝‐딥러닝-공부계획 ]]
