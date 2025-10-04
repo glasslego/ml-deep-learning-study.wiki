@@ -1,5 +1,3 @@
-# 특성 공학과 규제 (Feature Engineering & Regularization)
-
 ## 개요
 - **Feature Engineering**은 원시 데이터로부터 더 나은 특성을 생성하여 모델 성능을 향상시키는 과정
 - **Regularization**는 과적합을 방지하여 모델의 일반화 성능을 개선하는 기법
