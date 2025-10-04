@@ -18,3 +18,5 @@
 - [[ 트리의-앙상블-(Tree-Ensemble-Methods) ]]
 - [[ Clustering-Algorithms ]]
 - [[ K‐Means-Clustering ]]
+- [[ 주성분-분석-(Principal-Component-Analysis,-PCA) ]]
+
