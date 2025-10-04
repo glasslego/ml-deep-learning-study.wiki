@@ -13,6 +13,7 @@
 - [[ 규제(Regularization) ]]
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
 - [[ 확률적-경사-하강법-(Stochastic-Gradient-Descent,-SGD) ]]
+- [[ Sigmoid와-Softmax-함수 ]]
 - [[ 결정-트리-(Decision-Tree) ]]
 - [[ 교차-검증과-그리드-서치-(Cross-Validation-&-Grid-Search) ]]
 - [[ 트리의-앙상블-(Tree-Ensemble-Methods) ]]
