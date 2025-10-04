@@ -1,5 +1,3 @@
-# Logistic Regression의 손실 함수와 엔트로피
-
 ## 🎯 Logistic Regression이란?
 
 **분류(Classification) 문제**를 푸는 머신러닝 알고리즘입니다. 
