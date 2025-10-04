@@ -15,3 +15,4 @@
 - [[ 확률적-경사-하강법-(Stochastic-Gradient-Descent,-SGD) ]]
 - [[ 결정-트리-(Decision-Tree) ]]
 - [[ 교차-검증과-그리드-서치-(Cross-Validation-&-Grid-Search) ]]
+- [[ 트리의-앙상블-(Tree-Ensemble-Methods) ]]
