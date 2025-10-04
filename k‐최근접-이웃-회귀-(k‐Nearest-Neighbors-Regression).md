@@ -1,5 +1,3 @@
-# k-최근접 이웃 회귀 (k-Nearest Neighbors Regression)
-
 ## 개요
 - k-최근접 이웃 회귀는 분류 알고리즘인 k-NN을 회귀 문제에 적용한 것
 - 연속적인 수치를 예측하는 데 사용
