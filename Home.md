@@ -20,3 +20,7 @@
 - [[ K‐Means-Clustering ]]
 - [[ 주성분-분석-(Principal-Component-Analysis,-PCA) ]]
 
+## 딥러닝
+- [[ 인공-신경망-(Artificial-Neural-Networks) ]]
+
+
