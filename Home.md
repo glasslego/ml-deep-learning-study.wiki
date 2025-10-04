@@ -24,6 +24,8 @@
 - [[ 인공-신경망-(Artificial-Neural-Networks) ]]
 - [[ 심층-신경망-(Deep-Neural-Networks) ]]
 - [[ 신경망-모델-훈련-(Neural-Network-Training) ]]
+- [[ 합성곱-신경망을-사용한-이미지-분류-(Convolutional-Neural-Networks-for-Image-Classification) ]]
+
 
 
 
