@@ -23,6 +23,8 @@
 ## 딥러닝
 - [[ 인공-신경망-(Artificial-Neural-Networks) ]]
 - [[ 심층-신경망-(Deep-Neural-Networks) ]]
+- [[ 신경망-모델-훈련-(Neural-Network-Training) ]]
+
 
 
 
