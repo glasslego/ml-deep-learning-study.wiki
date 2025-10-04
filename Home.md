@@ -4,7 +4,14 @@
 ## 머신러닝
 - [[ 머신러닝-핵심-개념 ]]
 - [[ K‐최근접-이웃(K‐NN)-알고리즘 ]]
+
+- [[ 훈련-세트와-테스트-세트-(Train‐Test-Split) ]]
+- [[ 데이터-전처리-(Data-Preprocessing) ]]
+
+- [[ k‐최근접-이웃-회귀-(k‐Nearest-Neighbors-Regression) ]]
+- [[ 선형-회귀-(Linear-Regression) ]] 
 - [[ 선형회귀-분석 ]]
+
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
 - [[ 규제(Regularization) ]]
 - [[ 결정-트리-(Decision-Tree) ]]
