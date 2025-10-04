@@ -12,4 +12,5 @@
 - [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
 - [[ 규제(Regularization) ]]
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
+- [[ 확률적-경사-하강법-(Stochastic-Gradient-Descent,-SGD) ]]
 - [[ 결정-트리-(Decision-Tree) ]]
