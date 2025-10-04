@@ -12,6 +12,7 @@
 - [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
 - [[ 규제(Regularization) ]]
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
+- [[ Logistic Regression의 손실 함수와 엔트로피 ]]
 - [[ Gradient-Descent(경사-하강법)-&-Stochastic-Gradient-Descent(확률적-경사-하강법) ]]
 - [[ 확률적-경사-하강법-(Stochastic-Gradient-Descent,-SGD) ]]
 - [[ Sigmoid와-Softmax-함수 ]]
