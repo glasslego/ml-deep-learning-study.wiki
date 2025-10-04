@@ -27,7 +27,7 @@
 - [[ 합성곱-신경망을-사용한-이미지-분류-(Convolutional-Neural-Networks-for-Image-Classification) ]]
 - [[ 합성곱-신경망의-시각화-(CNN-Visualization) ]]
 - [[ 순환-신경망으로-IMDB-리뷰-분류하기-(RNN-for-IMDB-Review-Classification) ]]
-- 
+- [[ LSTM과 GRU 셀 (LSTM and GRU Cells) ]]
 
 
 
