@@ -10,5 +10,6 @@
 - [[ 선형-회귀-(Linear-Regression) ]] 
 - [[ 선형회귀-분석 ]]
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
+- [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
 - [[ 규제(Regularization) ]]
 - [[ 결정-트리-(Decision-Tree) ]]
