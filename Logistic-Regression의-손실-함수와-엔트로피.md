@@ -501,6 +501,3 @@ weights = {0: 1.0, 1: 10.0}  # 소수 클래스에 높은 가중치
 5. **실무에서는 BCEWithLogitsLoss나 CrossEntropyLoss 사용**
 
 ---
-
-*작성: ML 입문자를 위한 Logistic Regression & Cross-Entropy 가이드*  
-*마지막 수정: 2025년 10월*
