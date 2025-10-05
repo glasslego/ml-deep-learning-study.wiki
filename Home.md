@@ -27,6 +27,7 @@
 - [[ 주성분-분석-(Principal-Component-Analysis,-PCA) ]]
 
 ## 딥러닝
+- [[ 신경망(Neural-Network)-기초:-로지스틱-회귀로-이해하기 ]]
 - [[ 인공-신경망-(Artificial-Neural-Networks) ]]
 - [[ 심층-신경망-(Deep-Neural-Networks) ]]
 - [[ 신경망-모델-훈련-(Neural-Network-Training) ]]
