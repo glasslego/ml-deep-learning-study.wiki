@@ -25,6 +25,7 @@
 - [[ Clustering-Algorithms ]]
 - [[ K‐Means-Clustering ]]
 - [[ 주성분-분석-(Principal-Component-Analysis,-PCA) ]]
+- [[ PCA-(Principal-Component-Analysis) ]]
 
 ## 딥러닝
 - [[ 신경망(Neural-Network)-기초:-로지스틱-회귀로-이해하기 ]]
