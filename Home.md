@@ -9,7 +9,6 @@
 - [[ k‐최근접-이웃-회귀-(k‐Nearest-Neighbors-Regression) ]]
 - [[ 선형-회귀-(Linear-Regression) ]] 
 - [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
-- [[ 규제(Regularization) ]]
 ---
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
 - [[ 엔트로피와-정보-이론 ]]
