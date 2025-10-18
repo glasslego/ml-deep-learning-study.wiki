@@ -11,6 +11,7 @@
 - [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
 - [[ 규제(Regularization) ]]
 ---
+- [[ 로지스틱-회귀와-딥러닝--개념-이해하기 ]]
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
 - [[ 엔트로피와-정보-이론 ]]
 - [[ Logistic Regression의 손실 함수와 엔트로피 ]]
