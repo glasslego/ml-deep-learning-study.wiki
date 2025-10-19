@@ -9,13 +9,11 @@
 - [[ k‐최근접-이웃-회귀-(k‐Nearest-Neighbors-Regression) ]]
 - [[ 선형-회귀-(Linear-Regression) ]] 
 - [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
+
 ---
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
-- [[ 엔트로피와-정보-이론 ]]
-- [[ Logistic Regression의 손실 함수와 엔트로피 ]]
-- [[ Gradient-Descent(경사-하강법)-&-Stochastic-Gradient-Descent(확률적-경사-하강법) ]]
-- [[ 확률적-경사-하강법-(Stochastic-Gradient-Descent,-SGD) ]]
 - [[ Sigmoid와-Softmax-함수 ]]
+
 ---
 - [[ 결정-트리-(Decision-Tree) ]]
 - [[ 교차-검증과-그리드-서치-(Cross-Validation-&-Grid-Search) ]]
@@ -25,10 +23,18 @@
 - [[ 주성분-분석-(Principal-Component-Analysis,-PCA) ]]
 - [[ PCA-(Principal-Component-Analysis) ]]
 
-## 딥러닝
+--- 
+## Logistic Regression 과 딥러닝
 - [[ 로지스틱-회귀와-딥러닝--개념-이해하기 ]]
 - [[ Hidden-Layer로-XOR-문제-해결하기 ]]
-- [[ 신경망(Neural-Network)-기초:-로지스틱-회귀로-이해하기 ]]
+- [[ 엔트로피와-정보-이론 ]]
+- [[ Logistic Regression의 손실 함수와 엔트로피 ]]
+- [[ Gradient-Descent(경사-하강법)-&-Stochastic-Gradient-Descent(확률적-경사-하강법) ]]
+- [[ 확률적-경사-하강법-(Stochastic-Gradient-Descent,-SGD) ]]
+- [[ 신경망(Neural-Network)-기초:-로지스틱-회귀로-이해하기 ]] 
+
+## 딥러닝
+
 - [[ 인공-신경망-(Artificial-Neural-Networks) ]]
 - [[ 심층-신경망-(Deep-Neural-Networks) ]]
 - [[ 신경망-모델-훈련-(Neural-Network-Training) ]]
