@@ -1,7 +1,7 @@
 ## 학습 계획
 [[ 머신러닝‐딥러닝-공부계획 ]]
 
-## 머신러닝
+## 머신러닝 (supervised learning & unsupervised learning)
 - [[ 머신러닝-핵심-개념 ]]
 - [[ K‐최근접-이웃(K‐NN)-알고리즘 ]]
 - [[ 훈련-세트와-테스트-세트-(Train‐Test-Split) ]]
@@ -9,12 +9,8 @@
 - [[ k‐최근접-이웃-회귀-(k‐Nearest-Neighbors-Regression) ]]
 - [[ 선형-회귀-(Linear-Regression) ]] 
 - [[ 특성-공학과-규제-(Feature-Engineering-&-Regularization) ]]
-
----
 - [[ 로지스틱-회귀-(Logistic-Regression) ]]
 - [[ Sigmoid와-Softmax-함수 ]]
-
----
 - [[ 결정-트리-(Decision-Tree) ]]
 - [[ 교차-검증과-그리드-서치-(Cross-Validation-&-Grid-Search) ]]
 - [[ 트리의-앙상블-(Tree-Ensemble-Methods) ]]
