@@ -1,6 +1,5 @@
 ## 학습 계획
 [[ 머신러닝‐딥러닝-공부계획 ]]
-[[ https://github.com/glasslego/ml-deep-learning-study/wiki/%EB%B2%88%EC%99%B8%E2%80%90%EA%B8%B0%EC%88%A0%EB%B8%94%EB%A1%9C%EA%B7%B8 ]] 
 
 ## 머신러닝 (supervised learning & unsupervised learning)
 - [[ 머신러닝-핵심-개념 ]]
@@ -40,6 +39,8 @@
 - [[ 순환-신경망으로-IMDB-리뷰-분류하기-(RNN-for-IMDB-Review-Classification) ]]
 - [[ LSTM과 GRU 셀 (LSTM and GRU Cells) ]]
 
+### 번외
+- [[ 번외‐기술블로그 ]]
 
 
 
